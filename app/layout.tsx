@@ -17,6 +17,9 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   title: "FortressTodo — Zero-Knowledge Cryptographic Task Vault",
   description: "Secure, local, and encrypted task manager for security professionals.",
+  verification: {
+    google: "M1CIDM5z_kK6Va07FUyStoKupPF8Wi1AV2zLOa7e4fk",
+  },
 };
 
 export default function RootLayout({
